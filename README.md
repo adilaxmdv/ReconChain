@@ -303,9 +303,6 @@ Some tools may encounter rate limits. Consider:
 - Adding delays between scans
 - Using VPN or rotating proxies (with permission)
 
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
